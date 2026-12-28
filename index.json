@@ -12,6 +12,126 @@
     "path": "skills/prospect-automation/SKILL.md"
   },
   {
+    "slug": "sales-account-research",
+    "name": "sales-account-research",
+    "description": "Use when researching a specific prospect or account to understand its needs, stakeholders, and fit before contacting it.",
+    "path": "skills/sales-account-research/SKILL.md"
+  },
+  {
+    "slug": "sales-crm-update-proposals",
+    "name": "sales-crm-update-proposals",
+    "description": "Use when sales calls, emails, or meetings contain information that should be reflected in the CRM.",
+    "path": "skills/sales-crm-update-proposals/SKILL.md"
+  },
+  {
+    "slug": "sales-daily-cro-report",
+    "name": "sales-daily-cro-report",
+    "description": "Use when preparing the daily sales report for the business owner or chief revenue officer.",
+    "path": "skills/sales-daily-cro-report/SKILL.md"
+  },
+  {
+    "slug": "sales-discovery-and-qualification",
+    "name": "sales-discovery-and-qualification",
+    "description": "Use when reviewing discovery call notes or planning discovery questions to determine whether a sales opportunity is qualified.",
+    "path": "skills/sales-discovery-and-qualification/SKILL.md"
+  },
+  {
+    "slug": "sales-expansion-and-churn-signals",
+    "name": "sales-expansion-and-churn-signals",
+    "description": "Use when reviewing existing customers for signs of growth opportunities, renewal risk, or declining engagement.",
+    "path": "skills/sales-expansion-and-churn-signals/SKILL.md"
+  },
+  {
+    "slug": "sales-follow-up-and-nurture",
+    "name": "sales-follow-up-and-nurture",
+    "description": "Use when reviewing unanswered outreach, previous conversations, or stalled opportunities to decide who needs a follow-up and what to say.",
+    "path": "skills/sales-follow-up-and-nurture/SKILL.md"
+  },
+  {
+    "slug": "sales-icp-definition",
+    "name": "sales-icp-definition",
+    "description": "Use when defining who the business should sell to, choosing target segments, or refreshing an ideal customer profile before prospecting.",
+    "path": "skills/sales-icp-definition/SKILL.md"
+  },
+  {
+    "slug": "sales-inbound-lead-triage",
+    "name": "sales-inbound-lead-triage",
+    "description": "Use when a new inbound inquiry, demo request, or contact form arrives and needs to be assessed, routed, and answered.",
+    "path": "skills/sales-inbound-lead-triage/SKILL.md"
+  },
+  {
+    "slug": "sales-label-venue-partnerships",
+    "name": "sales-label-venue-partnerships",
+    "description": "Use when identifying and developing business partnerships, especially with music labels, venues, promoters, and similar organizations that serve a shared audience.",
+    "path": "skills/sales-label-venue-partnerships/SKILL.md"
+  },
+  {
+    "slug": "sales-lead-scoring",
+    "name": "sales-lead-scoring",
+    "description": "Use when ranking leads or accounts by fit and buying intent to decide which prospects the sales team should work on first.",
+    "path": "skills/sales-lead-scoring/SKILL.md"
+  },
+  {
+    "slug": "sales-meeting-preparation",
+    "name": "sales-meeting-preparation",
+    "description": "Use when preparing for a scheduled sales call, discovery meeting, or product demonstration.",
+    "path": "skills/sales-meeting-preparation/SKILL.md"
+  },
+  {
+    "slug": "sales-objection-and-competitive-response",
+    "name": "sales-objection-and-competitive-response",
+    "description": "Use when a prospect raises a concern about price, timing, trust, fit, or a competing product.",
+    "path": "skills/sales-objection-and-competitive-response/SKILL.md"
+  },
+  {
+    "slug": "sales-outbound-sequence-planning",
+    "name": "sales-outbound-sequence-planning",
+    "description": "Use when planning a multi-touch outbound sales sequence across email and other approved channels.",
+    "path": "skills/sales-outbound-sequence-planning/SKILL.md"
+  },
+  {
+    "slug": "sales-personalized-outreach-drafting",
+    "name": "sales-personalized-outreach-drafting",
+    "description": "Use when writing an individual first-touch sales message based on verified research about a prospect.",
+    "path": "skills/sales-personalized-outreach-drafting/SKILL.md"
+  },
+  {
+    "slug": "sales-pipeline-and-forecast-review",
+    "name": "sales-pipeline-and-forecast-review",
+    "description": "Use when reviewing open sales opportunities, assessing pipeline health, or preparing a revenue forecast.",
+    "path": "skills/sales-pipeline-and-forecast-review/SKILL.md"
+  },
+  {
+    "slug": "sales-proposal-and-sow-drafting",
+    "name": "sales-proposal-and-sow-drafting",
+    "description": "Use when drafting a sales proposal, quote, or statement of work for a qualified opportunity.",
+    "path": "skills/sales-proposal-and-sow-drafting/SKILL.md"
+  },
+  {
+    "slug": "sales-prospect-list-hygiene",
+    "name": "sales-prospect-list-hygiene",
+    "description": "Use when cleaning a prospect list, removing duplicates, checking contact data, or applying suppression rules before a sales campaign.",
+    "path": "skills/sales-prospect-list-hygiene/SKILL.md"
+  },
+  {
+    "slug": "sales-signal-based-prospecting",
+    "name": "sales-signal-based-prospecting",
+    "description": "Use when looking for timely reasons to contact prospects, such as launches, hiring, expansion, or other public buying signals.",
+    "path": "skills/sales-signal-based-prospecting/SKILL.md"
+  },
+  {
+    "slug": "sales-social-dm-drafting",
+    "name": "sales-social-dm-drafting",
+    "description": "Use when drafting a short, relevant direct message for a professional or business conversation on a social platform.",
+    "path": "skills/sales-social-dm-drafting/SKILL.md"
+  },
+  {
+    "slug": "sales-trial-to-paid-conversion",
+    "name": "sales-trial-to-paid-conversion",
+    "description": "Use when helping free or trial users decide whether to upgrade to a paid plan.",
+    "path": "skills/sales-trial-to-paid-conversion/SKILL.md"
+  },
+  {
     "slug": "social-media-cleanup",
     "name": "Social media cleanup",
     "description": "Use when someone wants to clean up their public social media (X, Instagram, TikTok, Facebook, Threads, LinkedIn, Reddit, YouTube): find and remove offensive posts, replies, likes, or comments (hate speech, homophobia, antisemitism, misogyny, racism, slurs) and unfollow porn or adult accounts.",
