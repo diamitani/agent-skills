@@ -34,7 +34,8 @@ Do not use for follow-ups to an existing conversation, bulk unpersonalized campa
 5. Explain one relevant benefit in plain language and add an approved proof point only if it supports that benefit.
 6. End with one specific, easy-to-decline request, such as asking whether the topic is relevant.
 7. Check length, tone, links, spelling, and every factual claim. Remove placeholders and unsupported numbers.
-8. Place the draft in the approval queue with the recipient, channel, and source notes.
+8. Done means the check passes: run `scripts/check_drafts.py drafts.jsonl --suppressed <do-not-contact list> --sent <sent log> --sent-today <n> --cap <daily cap>` on every batch. Rewrite only the drafts it fails, using its stated reason, at most twice; hold the rest and report them. If the script cannot run, check the same points by hand: verified address, dated source link, every fact present in the source, no placeholder, 130 words or fewer, an easy way to say no, no repeat or suppressed recipient, within the daily cap.
+9. Place the draft in the approval queue with the recipient, channel, and source notes.
 
 ## Outputs
 
