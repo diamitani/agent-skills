@@ -1,5 +1,11 @@
 [
   {
+    "slug": "build-loop",
+    "name": "build-loop",
+    "description": "Use for any build or edit request (app, feature, site, agent, automation, content pipeline): prompt, PAL intent, POP documents, agent builds, check, fix, and every edit goes back through PAL. Stops after 3 tries and holds for a person.",
+    "path": "skills/build-loop/SKILL.md"
+  },
+  {
     "slug": "project-board-organizer",
     "name": "project-board-organizer",
     "description": "Use when someone wants a messy project board (Asana, ClickUp, Monday, Trello, Notion, or Jira) audited and cleaned up: tasks rewritten for a specific audience and sections reorganized, with a preview before anything changes.",
